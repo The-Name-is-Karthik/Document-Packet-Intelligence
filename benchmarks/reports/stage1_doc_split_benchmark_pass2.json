@@ -1,0 +1,151 @@
+{
+  "dataset": "nutrientdocs/doc-split-benchmark",
+  "subset": "our200",
+  "split": "test",
+  "n_streams": 200,
+  "n_pages": 894,
+  "text_only": false,
+  "regime": "SHORT",
+  "pass2": true,
+  "n_pass2_queries": 154,
+  "metrics": {
+    "boundary_precision": 0.8286,
+    "boundary_recall": 0.5792,
+    "boundary_f1": 0.6818,
+    "page_grouping_accuracy": 0.5756,
+    "page_grouping_ari": 0.2766,
+    "classification_accuracy": null,
+    "classification_note": "N/A — doc-split-benchmark has no document-type labels",
+    "tp": 406,
+    "fp": 84,
+    "fn": 295,
+    "cohen_kappa": 0.1013
+  },
+  "performance": {
+    "elapsed_s": 200.05,
+    "avg_ms_per_pair": 252.18,
+    "peak_rss_mb": 1438.8
+  },
+  "per_stream_preview": [
+    {
+      "stream_id": "ac3f996fe212",
+      "n_pages": 6,
+      "n_docs_pred": 4,
+      "n_docs_gold": 2,
+      "boundary_f1": 0.0,
+      "page_grouping_accuracy": 0.2
+    },
+    {
+      "stream_id": "adcbd5e98d63",
+      "n_pages": 4,
+      "n_docs_pred": 4,
+      "n_docs_gold": 2,
+      "boundary_f1": 0.5,
+      "page_grouping_accuracy": 0.3333
+    },
+    {
+      "stream_id": "7d5c58c36651",
+      "n_pages": 8,
+      "n_docs_pred": 5,
+      "n_docs_gold": 5,
+      "boundary_f1": 0.75,
+      "page_grouping_accuracy": 0.7143
+    },
+    {
+      "stream_id": "c79dfdceda6d",
+      "n_pages": 5,
+      "n_docs_pred": 4,
+      "n_docs_gold": 2,
+      "boundary_f1": 0.5,
+      "page_grouping_accuracy": 0.5
+    },
+    {
+      "stream_id": "fe23307ee9e2",
+      "n_pages": 5,
+      "n_docs_pred": 5,
+      "n_docs_gold": 2,
+      "boundary_f1": 0.4,
+      "page_grouping_accuracy": 0.25
+    },
+    {
+      "stream_id": "11325abf279b",
+      "n_pages": 4,
+      "n_docs_pred": 2,
+      "n_docs_gold": 2,
+      "boundary_f1": 1.0,
+      "page_grouping_accuracy": 1.0
+    },
+    {
+      "stream_id": "5a4fa61888b9",
+      "n_pages": 8,
+      "n_docs_pred": 3,
+      "n_docs_gold": 3,
+      "boundary_f1": 0.5,
+      "page_grouping_accuracy": 0.7143
+    },
+    {
+      "stream_id": "b08697819181",
+      "n_pages": 5,
+      "n_docs_pred": 3,
+      "n_docs_gold": 2,
+      "boundary_f1": 0.6667,
+      "page_grouping_accuracy": 0.75
+    },
+    {
+      "stream_id": "dcf511190af4",
+      "n_pages": 6,
+      "n_docs_pred": 4,
+      "n_docs_gold": 3,
+      "boundary_f1": 0.8,
+      "page_grouping_accuracy": 0.8
+    },
+    {
+      "stream_id": "8dcb9fed3ada",
+      "n_pages": 4,
+      "n_docs_pred": 3,
+      "n_docs_gold": 2,
+      "boundary_f1": 0.6667,
+      "page_grouping_accuracy": 0.6667
+    },
+    {
+      "stream_id": "2eee9121759e",
+      "n_pages": 5,
+      "n_docs_pred": 2,
+      "n_docs_gold": 2,
+      "boundary_f1": 0.0,
+      "page_grouping_accuracy": 0.5
+    },
+    {
+      "stream_id": "e69bddc1ce1d",
+      "n_pages": 6,
+      "n_docs_pred": 4,
+      "n_docs_gold": 3,
+      "boundary_f1": 0.8,
+      "page_grouping_accuracy": 0.8
+    },
+    {
+      "stream_id": "25db7f443019",
+      "n_pages": 5,
+      "n_docs_pred": 3,
+      "n_docs_gold": 2,
+      "boundary_f1": 0.6667,
+      "page_grouping_accuracy": 0.75
+    },
+    {
+      "stream_id": "8822e83fea69",
+      "n_pages": 5,
+      "n_docs_pred": 3,
+      "n_docs_gold": 5,
+      "boundary_f1": 0.6667,
+      "page_grouping_accuracy": 0.5
+    },
+    {
+      "stream_id": "4f222f81516b",
+      "n_pages": 3,
+      "n_docs_pred": 2,
+      "n_docs_gold": 2,
+      "boundary_f1": 0.0,
+      "page_grouping_accuracy": 0.0
+    }
+  ]
+}

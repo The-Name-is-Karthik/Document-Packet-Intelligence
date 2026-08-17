@@ -1,0 +1,12 @@
+# Dev override: mount host HF cache + models while iterating locally.
+# Usage: docker compose -f docker-compose.yml -f docker-compose.dev.yml up --build
+
+services:
+  api:
+    environment:
+      - HF_HUB_OFFLINE=${HF_HUB_OFFLINE:-0}
+    volumes:
+      - ${HOME}/.cache/huggingface:/cache/huggingface
+      - ./models:/app/models
+      - ./configs:/app/configs:ro
+      - ./benchmarks:/app/benchmarks

@@ -1,0 +1,40 @@
+{
+  "tag": "openpss_short:963304_files.zip__concatenated",
+  "n_pages": 11,
+  "documents": [
+    {
+      "doc_id": "DOC-001",
+      "page_span": [
+        1,
+        6
+      ],
+      "document_type": "Report",
+      "type_confidence": 0.2463,
+      "n_pages": 6,
+      "split_confidence": 1.0
+    },
+    {
+      "doc_id": "DOC-002",
+      "page_span": [
+        7,
+        8
+      ],
+      "document_type": "Contract",
+      "type_confidence": 0.2595,
+      "n_pages": 2,
+      "split_confidence": 0.6578
+    },
+    {
+      "doc_id": "DOC-003",
+      "page_span": [
+        9,
+        11
+      ],
+      "document_type": "Letter / Correspondence",
+      "type_confidence": 0.3756,
+      "n_pages": 3,
+      "split_confidence": 0.8951
+    }
+  ],
+  "n_chunks": 21
+}

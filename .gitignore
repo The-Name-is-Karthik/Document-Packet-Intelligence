@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+data/
+models/*
+!models/boundary_hgb.joblib
+outputs/
+.env
+.DS_Store
+*.joblib
+!models/boundary_hgb.joblib

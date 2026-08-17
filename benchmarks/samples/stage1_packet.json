@@ -1,0 +1,19 @@
+{
+  "stream_id": "885442__concatenated",
+  "documents": [
+    {
+      "doc_id": "DOC-001",
+      "page_span": [
+        1,
+        2
+      ],
+      "positions": [
+        1,
+        2
+      ],
+      "split_confidence": 1.0,
+      "n_pages": 2
+    }
+  ],
+  "n_pages": 2
+}

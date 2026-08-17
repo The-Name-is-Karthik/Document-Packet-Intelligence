@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.git/
+.gitignore
+data/
+outputs/
+*.egg-info/
+dist/
+build/
+.env
+.DS_Store
+benchmarks/samples/
+agent-transcripts/
+*.pdf
+# Keep models/boundary_hgb.joblib in build context

@@ -1,0 +1,84 @@
+{
+  "tag": "openpss_short:902217__concatenated",
+  "elapsed_s": 7.4,
+  "n_pages": 38,
+  "documents": [
+    {
+      "doc_id": "DOC-001",
+      "pages": "1–2",
+      "type": "Letter / Correspondence",
+      "type_confidence": 0.5594,
+      "split_confidence": 1.0,
+      "n_pages": 2,
+      "merged": false
+    },
+    {
+      "doc_id": "DOC-002",
+      "pages": "3–8",
+      "type": "Letter / Correspondence",
+      "type_confidence": 0.6712,
+      "split_confidence": 0.6806,
+      "n_pages": 6,
+      "merged": false
+    },
+    {
+      "doc_id": "DOC-003",
+      "pages": "9–12",
+      "type": "Invoice",
+      "type_confidence": 0.2179,
+      "split_confidence": 0.6831,
+      "n_pages": 4,
+      "merged": false
+    },
+    {
+      "doc_id": "DOC-004",
+      "pages": "13–37",
+      "type": "Other",
+      "type_confidence": 0.35,
+      "split_confidence": 0.6624,
+      "n_pages": 25,
+      "merged": false
+    },
+    {
+      "doc_id": "DOC-005",
+      "pages": "38–38",
+      "type": "Letter / Correspondence",
+      "type_confidence": 0.2914,
+      "split_confidence": 0.6845,
+      "n_pages": 1,
+      "merged": false
+    }
+  ],
+  "n_chunks": 50,
+  "n_tables": 0,
+  "chunk_preview": [
+    {
+      "doc_id": "DOC-001",
+      "document_type": "Letter / Correspondence",
+      "page": 1,
+      "is_table": false,
+      "text": "<!-- [DocID: DOC-001 | Type: Letter / Correspondence | Page: 1] -->\nVan:\n\ng —.:uungcx\\_‚»\"lcl ugas-\n\n \n\n \n\nVerzonden: maandag 12 november 2018 9:03\n\nAan: \\ P }\n\nCC: i _ e e\nOnderwerp: RE: BWT 35-18-8020 [WIA_39452]\n\nGeachte heer/mevrouwf\n\nVan de heerfT . “3 ontving ik een out of office, verwijzend naar u. Graag wijs ik u op onderstaand\nuitstelverzoek.\n\nTevens zou ik graag de volledige beschrijving van de constatering d.d. 14 augustus 2018 ontvangen, waarnaar\nwordt verwezen in de brief gedateerd 30 oktober 2038.\n\nVast hartelijk dank voor de moeite.\n\nMet vriendelijke groet,\n\nj\n\n‘ 1e, advocaat\n\nT +31 20 5313010\nM+31622 260530\nE\n\n- -\n\nWIERINGA ADVOCATEN\n\nPostbus 10100, 1001 EC Amsterdam\nIJdok 17, 1013 MM Amsterdam\nwww.wieringa.nl\n\nThe information contained In thls message and In any attachment thereto is confidential. If you have received it by mistake, please call us at +31 20 624 6811 or\ne-mall the sender, and delete this message and [ts attachment(s) from your system. Any unauthorised use or dissemination n whole orin partis strictiy\nprohibited. Any relatlon between our clients, Including partners, staff and agents, and Wieringa Advocaten, including partners, staff and agents, wIll be subject"
+    },
+    {
+      "doc_id": "DOC-001",
+      "document_type": "Letter / Correspondence",
+      "page": 1,
+      "is_table": false,
+      "text": "<!-- [DocID: DOC-001 | Type: Letter / Correspondence | Page: 1] -->\nta Dutch law only, and any unsolved dispute related thereto shal be submitted to authorities and caurts In the Netherlands only, Any liability for services\nprovided by Wieringa Advocaten or its partners <hall be limited to the amount which 15 paid out under the firm's professional liability insurance n the matter\n\nconcerned. KvK no.: 34372239\n\n \n\n \n\n \n\nVan: i E\n\nVerzonden: vrijdag 9 november 2018 15:39\n\nAan:{ . v ; : E 4\n& 41 z . o de\n\nc_cí 7 a i m __ĳ\n\nOnderwerp: BWT 35-18-8020 [WIA_39452]\n\nGeachte heer ® ‚ geachte heer/mevrouwf m\n\nI bericht u namens Museum of Amsterdam Illusions als volgt. Op 30 oktober l. is een voornemen tot handhaving\naan cliënte verzonden met kenmerk BWT 35-18-8020. In het voornemen is aan cliënte een termijn van twee weken\nna dagtekening van het voornemen gesteld om een zienswijze in te dienen. Deze termijn loopt af op dinsdag 13\n\nnovembera.5."
+    },
+    {
+      "doc_id": "DOC-001",
+      "document_type": "Letter / Correspondence",
+      "page": 2,
+      "is_table": false,
+      "text": "<!-- [DocID: DOC-001 | Type: Letter / Correspondence | Page: 2] -->\nCliënte heeft mij om advies verzocht in bovengenoemde kwestie. Na bestudering van het dossier en advisering van\ncliënte, kan ik u nader berichten. Ik verzoek u mij deze gelegenheid te bieden en te bevestigen dat nadere *\nprocedurele stappen worden opgeschort. Vanwege verblijf in het buitenland van de bestuurder van cliënte is\noverleg op korte termijn niet mogelijk. Ik verzoek u daarom de termijn voor het indienen van de zienswijze te\n\nverlengen tot en met 11 december 2018,\nIk verneem graag van u.\n\nMet vriendelijke groet,\n\n__\n\nde e e\n\nj\n\nThe information contaîned in this message and In any attachment thereto s confidential. If you have received it by mistake, please call us at +31 20 624 681101\ne-mail the sender, and delete thls message and [ts attachment(s) from your systerm. Any unauthorised use or dissemination in whole o n partis strietly\nprohibited. Any relation between ourclients, Including partners, staff and agents, and Wieringa Advocaten, Including partners, staff and agents, will be subject\nto Dutch law only, and any unsolved dispute related thereto shal| be submitted to authorities and courts In the Netherlands only, Any liability for services"
+    },
+    {
+      "doc_id": "DOC-001",
+      "document_type": "Letter / Correspondence",
+      "page": 2,
+      "is_table": false,
+      "text": "<!-- [DocID: DOC-001 | Type: Letter / Correspondence | Page: 2] -->\nprovided by Wieringa Advocaten or |ts partners shall be limited tothe amount which is paid out under the firm's professional llability Iinsurance Ìn the matter\n\nconcerned. KvK no.:34372239"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+device: auto
+
+paths:
+  data_dir: data
+  models_dir: models
+  outputs_dir: outputs
+  reports_dir: benchmarks/reports
+
+stage1:
+  text_model: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+  vision_model: mobilenet_v3_small
+  tail_tokens: 200
+  head_tokens: 200
+  high_threshold: 0.85
+  low_threshold: 0.15
+  orphan_threshold: 0.60
+  # 0.55 max F1 on Exp C; 0.62 preferred for precision + grouping (see TECHNICAL_REPORT)
+  short_threshold: 0.62
+  long_threshold: 0.48
+  viterbi_stay: 0.72
+  type_labels:
+    - Invoice
+    - Receipt
+    - Contract
+    - Financial Statement
+    - Form / Application
+    - Letter / Correspondence
+    - Resume
+    - Report
+    - Other
+  pass2_enabled: false
+  pass2_low: 0.40
+  pass2_high: 0.70

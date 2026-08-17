@@ -1,0 +1,168 @@
+{
+  "stage": 1,
+  "subset": "short_heavy_long_capped",
+  "train_regimes": [
+    "SHORT",
+    "LONG"
+  ],
+  "streams_per_regime": 50,
+  "long_max_pages": 80,
+  "data_source": "nutrientdocs/openpss-mirror",
+  "image_features": "MobileNetV3-Small (stream HF image -> encode -> drop pixels)",
+  "text_features": "paraphrase-multilingual-MiniLM-L12-v2",
+  "device": "mps",
+  "train": {
+    "n_streams": 100,
+    "n_pages": 7951,
+    "n_pairs": 7851,
+    "encode_s": 85.89,
+    "fit_s": 65.31,
+    "by_regime": {
+      "SHORT": {
+        "n_streams": 50,
+        "n_pages": 4870,
+        "n_pairs": 4820,
+        "encode_s": 45.63,
+        "max_pages": null
+      },
+      "LONG": {
+        "n_streams": 50,
+        "n_pages": 3081,
+        "n_pairs": 3031,
+        "encode_s": 40.25,
+        "max_pages": 80
+      }
+    }
+  },
+  "eval": {
+    "regime": "SHORT",
+    "n_streams": 108,
+    "n_pages": 11462,
+    "elapsed_s": 352.35,
+    "inference_latency_ms_per_pair": 35.61
+  },
+  "threshold_sweep": [
+    {
+      "boundary_precision": 0.2682,
+      "boundary_recall": 0.5588,
+      "boundary_f1": 0.3625,
+      "page_grouping_accuracy": 0.7594,
+      "page_grouping_ari": 0.1145,
+      "tp": 784,
+      "fp": 2139,
+      "fn": 619,
+      "cohen_kappa": 0.2361,
+      "threshold": 0.5,
+      "viterbi_stay": 0.72
+    },
+    {
+      "boundary_precision": 0.307,
+      "boundary_recall": 0.4925,
+      "boundary_f1": 0.3782,
+      "page_grouping_accuracy": 0.8018,
+      "page_grouping_ari": 0.2139,
+      "tp": 691,
+      "fp": 1560,
+      "fn": 712,
+      "cohen_kappa": 0.2678,
+      "threshold": 0.55,
+      "viterbi_stay": 0.72
+    },
+    {
+      "boundary_precision": 0.3698,
+      "boundary_recall": 0.3015,
+      "boundary_f1": 0.3322,
+      "page_grouping_accuracy": 0.8516,
+      "page_grouping_ari": 0.3023,
+      "tp": 423,
+      "fp": 721,
+      "fn": 980,
+      "cohen_kappa": 0.2496,
+      "threshold": 0.62,
+      "viterbi_stay": 0.72
+    },
+    {
+      "boundary_precision": 0.6034,
+      "boundary_recall": 0.1269,
+      "boundary_f1": 0.2097,
+      "page_grouping_accuracy": 0.8829,
+      "page_grouping_ari": 0.5159,
+      "tp": 178,
+      "fp": 117,
+      "fn": 1225,
+      "cohen_kappa": 0.1745,
+      "threshold": 0.68,
+      "viterbi_stay": 0.72
+    },
+    {
+      "boundary_precision": 0.6135,
+      "boundary_recall": 0.1233,
+      "boundary_f1": 0.2053,
+      "page_grouping_accuracy": 0.8832,
+      "page_grouping_ari": 0.5166,
+      "tp": 173,
+      "fp": 109,
+      "fn": 1230,
+      "cohen_kappa": 0.1714,
+      "threshold": 0.74,
+      "viterbi_stay": 0.72
+    },
+    {
+      "boundary_precision": 0.6135,
+      "boundary_recall": 0.1233,
+      "boundary_f1": 0.2053,
+      "page_grouping_accuracy": 0.8832,
+      "page_grouping_ari": 0.5166,
+      "tp": 173,
+      "fp": 109,
+      "fn": 1230,
+      "cohen_kappa": 0.1714,
+      "threshold": 0.8,
+      "viterbi_stay": 0.72
+    },
+    {
+      "boundary_precision": 0.6135,
+      "boundary_recall": 0.1233,
+      "boundary_f1": 0.2053,
+      "page_grouping_accuracy": 0.8832,
+      "page_grouping_ari": 0.5166,
+      "tp": 173,
+      "fp": 109,
+      "fn": 1230,
+      "cohen_kappa": 0.1714,
+      "threshold": 0.85,
+      "viterbi_stay": 0.72
+    }
+  ],
+  "selected": {
+    "boundary_precision": 0.307,
+    "boundary_recall": 0.4925,
+    "boundary_f1": 0.3782,
+    "page_grouping_accuracy": 0.8018,
+    "page_grouping_ari": 0.2139,
+    "tp": 691,
+    "fp": 1560,
+    "fn": 712,
+    "cohen_kappa": 0.2678,
+    "threshold": 0.55,
+    "viterbi_stay": 0.72
+  },
+  "boundary_precision": 0.307,
+  "boundary_recall": 0.4925,
+  "boundary_f1": 0.3782,
+  "page_grouping_accuracy": 0.8018,
+  "page_grouping_ari": 0.2139,
+  "classification_accuracy": null,
+  "classification_note": "OpenPSS has no document-type labels; type classifier not scored.",
+  "inference_latency_ms_per_pair": 35.61,
+  "memory_rss_mb_peak": 1845.5,
+  "model_size_mb": 5.287,
+  "total_elapsed_s": 512.5,
+  "counts": {
+    "tp": 691,
+    "fp": 1560,
+    "fn": 712
+  },
+  "cohen_kappa": 0.2678,
+  "sample_output": "/Users/JohnnyBlaze/Desktop/doc-packet-intelligence/benchmarks/samples/stage1_packet.json"
+}

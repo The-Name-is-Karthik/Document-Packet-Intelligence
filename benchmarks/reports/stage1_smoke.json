@@ -1,0 +1,38 @@
+{
+  "stage": 1,
+  "subset": "smoke",
+  "regime": "SHORT",
+  "data_source": "nutrientdocs/openpss-mirror",
+  "image_features": "MobileNetV3-Small (stream HF image -> encode -> drop pixels)",
+  "text_features": "paraphrase-multilingual-MiniLM-L12-v2",
+  "device": "mps",
+  "train": {
+    "n_streams": 20,
+    "n_pages": 2245,
+    "n_pairs": 2225,
+    "encode_s": 24.36,
+    "fit_s": 55.84
+  },
+  "eval": {
+    "n_streams": 20,
+    "n_pages": 2878,
+    "elapsed_s": 86.66
+  },
+  "boundary_precision": 0.2787,
+  "boundary_recall": 0.3137,
+  "boundary_f1": 0.2951,
+  "page_grouping_accuracy": 0.8589,
+  "page_grouping_ari": 0.439,
+  "classification_accuracy": null,
+  "classification_note": "OpenPSS has no document-type labels; type classifier not scored on this smoke.",
+  "inference_latency_ms_per_pair": 41.63,
+  "memory_rss_mb_peak": 1631.6,
+  "model_size_mb": 4.844,
+  "total_elapsed_s": 175.53,
+  "counts": {
+    "tp": 85,
+    "fp": 220,
+    "fn": 186
+  },
+  "cohen_kappa": 0.217
+}

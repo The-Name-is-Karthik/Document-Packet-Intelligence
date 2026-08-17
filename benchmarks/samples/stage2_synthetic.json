@@ -1,0 +1,66 @@
+{
+  "tag": "synthetic_assignment_style",
+  "elapsed_s": 7.44,
+  "n_pages": 4,
+  "documents": [
+    {
+      "doc_id": "DOC-001",
+      "pages": "1–2",
+      "type": "Invoice",
+      "type_confidence": 0.6437,
+      "split_confidence": 1.0,
+      "n_pages": 2,
+      "merged": false
+    },
+    {
+      "doc_id": "DOC-002",
+      "pages": "3–3",
+      "type": "Resume",
+      "type_confidence": 0.897,
+      "split_confidence": 1.0,
+      "n_pages": 1,
+      "merged": false
+    },
+    {
+      "doc_id": "DOC-003",
+      "pages": "4–4",
+      "type": "Letter / Correspondence",
+      "type_confidence": 0.6916,
+      "split_confidence": 1.0,
+      "n_pages": 1,
+      "merged": false
+    }
+  ],
+  "n_chunks": 5,
+  "n_tables": 1,
+  "chunk_preview": [
+    {
+      "doc_id": "DOC-001",
+      "document_type": "Invoice",
+      "page": 1,
+      "is_table": false,
+      "text": "<!-- [DocID: DOC-001 | Type: Invoice | Page: 1] -->\nINVOICE #8821\nAmount due: EUR 1200\nVAT 21%\nPlease pay within 14 days."
+    },
+    {
+      "doc_id": "DOC-001",
+      "document_type": "Invoice",
+      "page": 2,
+      "is_table": false,
+      "text": "<!-- [DocID: DOC-001 | Type: Invoice | Page: 2] -->\nLine items"
+    },
+    {
+      "doc_id": "DOC-001",
+      "document_type": "Invoice",
+      "page": 2,
+      "is_table": true,
+      "text": "<!-- [DocID: DOC-001 | Type: Invoice | Page: 2] -->\n| Item | Qty | Price |\n| --- | --- | --- |\n| Paper | 10 | 20 |\n| Toner | 2 | 40 |"
+    },
+    {
+      "doc_id": "DOC-002",
+      "document_type": "Resume",
+      "page": 3,
+      "is_table": false,
+      "text": "<!-- [DocID: DOC-002 | Type: Resume | Page: 3] -->\nCurriculum Vitae\nJane Doe\nEducation: MSc Computer Science\nWork experience: Software engineer 2019-2024"
+    }
+  ]
+}

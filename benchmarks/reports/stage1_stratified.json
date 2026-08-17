@@ -1,0 +1,66 @@
+{
+  "stage": 1,
+  "subset": "stratified_50_50",
+  "train_regimes": [
+    "SHORT",
+    "LONG"
+  ],
+  "streams_per_regime": 50,
+  "data_source": "nutrientdocs/openpss-mirror",
+  "image_features": "MobileNetV3-Small (stream HF image -> encode -> drop pixels)",
+  "text_features": "paraphrase-multilingual-MiniLM-L12-v2",
+  "device": "mps",
+  "train": {
+    "n_streams": 100,
+    "n_pages": 42830,
+    "n_pairs": 42730,
+    "encode_s": 351.98,
+    "fit_s": 94.08,
+    "by_regime": {
+      "SHORT": {
+        "n_streams": 50,
+        "n_pages": 4870,
+        "n_pairs": 4820,
+        "encode_s": 45.11
+      },
+      "LONG": {
+        "n_streams": 50,
+        "n_pages": 37960,
+        "n_pairs": 37910,
+        "encode_s": 306.87
+      }
+    }
+  },
+  "eval": {
+    "boundary_precision": 0.339,
+    "boundary_recall": 0.4797,
+    "boundary_f1": 0.3973,
+    "page_grouping_accuracy": 0.8218,
+    "page_grouping_ari": 0.2227,
+    "tp": 673,
+    "fp": 1312,
+    "fn": 730,
+    "cohen_kappa": 0.2964,
+    "n_streams": 108,
+    "n_pages": 11462,
+    "elapsed_s": 277.82,
+    "inference_latency_ms_per_pair": 32.11
+  },
+  "boundary_precision": 0.339,
+  "boundary_recall": 0.4797,
+  "boundary_f1": 0.3973,
+  "page_grouping_accuracy": 0.8218,
+  "page_grouping_ari": 0.2227,
+  "classification_accuracy": null,
+  "classification_note": "OpenPSS has no document-type labels; type classifier not scored.",
+  "inference_latency_ms_per_pair": 32.11,
+  "memory_rss_mb_peak": 1689.0,
+  "model_size_mb": 4.099,
+  "total_elapsed_s": 732.27,
+  "counts": {
+    "tp": 673,
+    "fp": 1312,
+    "fn": 730
+  },
+  "cohen_kappa": 0.2964
+}

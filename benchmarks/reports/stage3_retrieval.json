@@ -1,0 +1,443 @@
+{
+  "dataset": "OpenPSS SHORT test (real OCR packets, not synthetic)",
+  "index": {
+    "openpss_902217": {
+      "stream_id": "902217__concatenated",
+      "n_pages": 38,
+      "n_chunks": 50,
+      "index_s": 0.967
+    },
+    "openpss_963387": {
+      "stream_id": "963387__concatenated",
+      "n_pages": 8,
+      "n_chunks": 13,
+      "index_s": 0.418
+    }
+  },
+  "latency": {
+    "openpss_query_s": 0.2705,
+    "avg_ms_per_query": 16.91
+  },
+  "rss_mb_peak": 1193.4,
+  "metrics": {
+    "openpss_real": {
+      "n_queries": 16,
+      "recall@1": 0.625,
+      "recall@3": 0.6875,
+      "recall@5": 0.875,
+      "precision@1": 0.625,
+      "precision@5": 0.25,
+      "ndcg@5": 0.7017,
+      "mrr": 0.7001
+    },
+    "per_stream": {
+      "openpss_902217": {
+        "stream_id": "902217__concatenated",
+        "n_pages": 38,
+        "n_chunks": 50,
+        "index_s": 0.967,
+        "n_queries": 8,
+        "recall@1": 0.5,
+        "recall@3": 0.625,
+        "recall@5": 0.75,
+        "precision@1": 0.5,
+        "precision@5": 0.25,
+        "ndcg@5": 0.5697,
+        "mrr": 0.5938,
+        "per_query": [
+          {
+            "id": "o1",
+            "query": "BWT 35-18-8020",
+            "packet": "openpss_902217",
+            "recall@1": 1.0,
+            "recall@3": 1.0,
+            "recall@5": 1.0,
+            "precision@1": 1.0,
+            "precision@5": 0.6,
+            "ndcg@5": 0.8319,
+            "mrr": 1.0,
+            "top1": {
+              "doc_id": "DOC-002",
+              "page": 3,
+              "score": 0.038837
+            }
+          },
+          {
+            "id": "o2",
+            "query": "WIA_39452",
+            "packet": "openpss_902217",
+            "recall@1": 1.0,
+            "recall@3": 1.0,
+            "recall@5": 1.0,
+            "precision@1": 1.0,
+            "precision@5": 0.4,
+            "ndcg@5": 0.6714,
+            "mrr": 1.0,
+            "top1": {
+              "doc_id": "DOC-002",
+              "page": 3,
+              "score": 0.038811
+            }
+          },
+          {
+            "id": "o3",
+            "query": "WIERINGA ADVOCATEN IJdok 17",
+            "packet": "openpss_902217",
+            "recall@1": 1.0,
+            "recall@3": 1.0,
+            "recall@5": 1.0,
+            "precision@1": 1.0,
+            "precision@5": 0.2,
+            "ndcg@5": 1.0,
+            "mrr": 1.0,
+            "top1": {
+              "doc_id": "DOC-001",
+              "page": 1,
+              "score": 0.038534
+            }
+          },
+          {
+            "id": "o4",
+            "query": "verlengen tot en met 11 december 2018 zienswijze",
+            "packet": "openpss_902217",
+            "recall@1": 0.0,
+            "recall@3": 0.0,
+            "recall@5": 0.0,
+            "precision@1": 0.0,
+            "precision@5": 0.0,
+            "ndcg@5": 0.0,
+            "mrr": 0.0,
+            "top1": {
+              "doc_id": "DOC-002",
+              "page": 3,
+              "score": 0.030092
+            }
+          },
+          {
+            "id": "o5",
+            "query": "Museum of Amsterdam Illusions kenmerk",
+            "packet": "openpss_902217",
+            "recall@1": 0.0,
+            "recall@3": 0.0,
+            "recall@5": 0.0,
+            "precision@1": 0.0,
+            "precision@5": 0.0,
+            "ndcg@5": 0.0,
+            "mrr": 0.0,
+            "top1": {
+              "doc_id": "DOC-003",
+              "page": 9,
+              "score": 0.032787
+            }
+          },
+          {
+            "id": "o6",
+            "query": "Oudezijds Voorburgwal gemeente Amsterdam",
+            "packet": "openpss_902217",
+            "recall@1": 1.0,
+            "recall@3": 1.0,
+            "recall@5": 1.0,
+            "precision@1": 1.0,
+            "precision@5": 0.2,
+            "ndcg@5": 1.0,
+            "mrr": 1.0,
+            "top1": {
+              "doc_id": "DOC-002",
+              "page": 5,
+              "score": 0.032787
+            }
+          },
+          {
+            "id": "o7",
+            "query": "KvK no.: 34372239",
+            "packet": "openpss_902217",
+            "recall@1": 0.0,
+            "recall@3": 1.0,
+            "recall@5": 1.0,
+            "precision@1": 0.0,
+            "precision@5": 0.4,
+            "ndcg@5": 0.6241,
+            "mrr": 0.5,
+            "top1": {
+              "doc_id": "DOC-002",
+              "page": 3,
+              "score": 0.039559
+            }
+          },
+          {
+            "id": "o8",
+            "query": "uitstelverzoek constatering 14 augustus 2018",
+            "packet": "openpss_902217",
+            "recall@1": 0.0,
+            "recall@3": 0.0,
+            "recall@5": 1.0,
+            "precision@1": 0.0,
+            "precision@5": 0.2,
+            "ndcg@5": 0.4307,
+            "mrr": 0.25,
+            "top1": {
+              "doc_id": "DOC-003",
+              "page": 12,
+              "score": 0.029551
+            }
+          }
+        ]
+      },
+      "openpss_963387": {
+        "stream_id": "963387__concatenated",
+        "n_pages": 8,
+        "n_chunks": 13,
+        "index_s": 0.418,
+        "n_queries": 8,
+        "recall@1": 0.75,
+        "recall@3": 0.75,
+        "recall@5": 1.0,
+        "precision@1": 0.75,
+        "precision@5": 0.25,
+        "ndcg@5": 0.8338,
+        "mrr": 0.8063,
+        "per_query": [
+          {
+            "id": "g1",
+            "query": "Wob-coördinatie stadsdeel Noord Verslag Schouw Gembo",
+            "packet": "openpss_963387",
+            "recall@1": 1.0,
+            "recall@3": 1.0,
+            "recall@5": 1.0,
+            "precision@1": 1.0,
+            "precision@5": 0.2,
+            "ndcg@5": 1.0,
+            "mrr": 1.0,
+            "top1": {
+              "doc_id": "DOC-001",
+              "page": 1,
+              "score": 0.032787
+            }
+          },
+          {
+            "id": "g2",
+            "query": "Verslag veiligheidsschouw Gembo terrein Maandag 28 oktober 2019",
+            "packet": "openpss_963387",
+            "recall@1": 1.0,
+            "recall@3": 1.0,
+            "recall@5": 1.0,
+            "precision@1": 1.0,
+            "precision@5": 0.6,
+            "ndcg@5": 0.8529,
+            "mrr": 1.0,
+            "top1": {
+              "doc_id": "DOC-001",
+              "page": 2,
+              "score": 0.032787
+            }
+          },
+          {
+            "id": "g3",
+            "query": "trailerhelling SPELREGELS niet geparkeerd",
+            "packet": "openpss_963387",
+            "recall@1": 0.0,
+            "recall@3": 0.0,
+            "recall@5": 1.0,
+            "precision@1": 0.0,
+            "precision@5": 0.2,
+            "ndcg@5": 0.3869,
+            "mrr": 0.2,
+            "top1": {
+              "doc_id": "DOC-004",
+              "page": 7,
+              "score": 0.031778
+            }
+          },
+          {
+            "id": "g4",
+            "query": "speedboten waterpolitie Locatie 2 kinderen zwemmen",
+            "packet": "openpss_963387",
+            "recall@1": 1.0,
+            "recall@3": 1.0,
+            "recall@5": 1.0,
+            "precision@1": 1.0,
+            "precision@5": 0.2,
+            "ndcg@5": 1.0,
+            "mrr": 1.0,
+            "top1": {
+              "doc_id": "DOC-003",
+              "page": 4,
+              "score": 0.032787
+            }
+          },
+          {
+            "id": "g5",
+            "query": "Pizza aan het I nachtelijke uren",
+            "packet": "openpss_963387",
+            "recall@1": 0.0,
+            "recall@3": 0.0,
+            "recall@5": 1.0,
+            "precision@1": 0.0,
+            "precision@5": 0.2,
+            "ndcg@5": 0.4307,
+            "mrr": 0.25,
+            "top1": {
+              "doc_id": "DOC-002",
+              "page": 3,
+              "score": 0.032266
+            }
+          },
+          {
+            "id": "g6",
+            "query": "MORA melding grof vuil prullenbak pizzadozen",
+            "packet": "openpss_963387",
+            "recall@1": 1.0,
+            "recall@3": 1.0,
+            "recall@5": 1.0,
+            "precision@1": 1.0,
+            "precision@5": 0.2,
+            "ndcg@5": 1.0,
+            "mrr": 1.0,
+            "top1": {
+              "doc_id": "DOC-002",
+              "page": 3,
+              "score": 0.032787
+            }
+          },
+          {
+            "id": "g7",
+            "query": "verboden aan te meren MORA illegaal bewoonde boot",
+            "packet": "openpss_963387",
+            "recall@1": 1.0,
+            "recall@3": 1.0,
+            "recall@5": 1.0,
+            "precision@1": 1.0,
+            "precision@5": 0.2,
+            "ndcg@5": 1.0,
+            "mrr": 1.0,
+            "top1": {
+              "doc_id": "DOC-003",
+              "page": 5,
+              "score": 0.032787
+            }
+          },
+          {
+            "id": "g8",
+            "query": "VERZOEK om cijfers bekeurde parkeer hangjongeren",
+            "packet": "openpss_963387",
+            "recall@1": 1.0,
+            "recall@3": 1.0,
+            "recall@5": 1.0,
+            "precision@1": 1.0,
+            "precision@5": 0.2,
+            "ndcg@5": 1.0,
+            "mrr": 1.0,
+            "top1": {
+              "doc_id": "DOC-004",
+              "page": 8,
+              "score": 0.032787
+            }
+          }
+        ]
+      }
+    }
+  },
+  "samples": {
+    "openpss_902217": {
+      "o1": [
+        {
+          "doc_id": "DOC-002",
+          "document_type": "Letter / Correspondence",
+          "page": 3,
+          "score": 0.038837,
+          "evidence_text": "<!-- [DocID: DOC-002 | Type: Letter / Correspondence | Page: 3] -->\nVan: a G g\n\nVerzonden: maandag 12 november 2018 9:07\n\nAal‘l: ‘__‚ aa . A de , J\n\nCC: E -\n\nOnderwerp: FW: BWT 35-18-8020 [WIA_39452]\n\nBijlagen: RE: BWT 35-18-8020 [WIA _ 39452]\n\nGeachte heer/mevrouw :\n\nInmiddels ontving ik zowel van de hee. valsde heer! _ _ten out of office. Graag verwijs iku naar\n\nbijgevoegd verzoek, Ik hoop dat u"
+        },
+        {
+          "doc_id": "DOC-002",
+          "document_type": "Letter / Correspondence",
+          "page": 4,
+          "score": 0.037919,
+          "evidence_text": "<!-- [DocID: DOC-002 | Type: Letter / Correspondence | Page: 4] -->\nVan: l e E\n\n \n\nVerzonden: vrijdag 9 november 2018 15:39\n\nAan: & _ f Ë __\ncc: x _\n\nOnderwerp: BWT 35-18-8020 [WIA_39452]\n\nGeachteheer __ _ f@chte heer/mevrouw{ '\n\nI bericht u namens Museum of Amsterdam IIlusions als volgt. Op 30 oktober l is een voornemen tot handhaving\naan cliënte verzonden met kenmerk BWT 35-18-8020. In het voorn"
+        }
+      ],
+      "o2": [
+        {
+          "doc_id": "DOC-002",
+          "document_type": "Letter / Correspondence",
+          "page": 3,
+          "score": 0.038811,
+          "evidence_text": "<!-- [DocID: DOC-002 | Type: Letter / Correspondence | Page: 3] -->\nprovided by Wieringa Advocaten or Its partners shall be limited to the amount which is paid out under the firm's professional liability insurance in the matter\nconcerned. KvK n0.: 34372239\n\n \n\nVan: _\n\nVerzonden: maandag 12 november 2018 09:04\nAan: x\n\nOnderwerp: Automatisch antwoord: BWT 35-18-8020 [WIA_39452]\n\n_\n\nGeachte heer/mevr"
+        },
+        {
+          "doc_id": "DOC-004",
+          "document_type": "Other",
+          "page": 20,
+          "score": 0.03824,
+          "evidence_text": "<!-- [DocID: DOC-004 | Type: Other | Page: 20] -->\ni„452043H 3IAON JO wnesnW ,\n\n3U1 UI UaaJ9S 3MOWE OMI 03 UEI 3Uu0ÁI3Ag\njsia3921ey2 au1 UuM 19e121u: pue zo[d\n\neu1 UI paA[OAUuI %OOT 34E sisanS euL jpaa1ueiens\ns! sSuonows JO 2ueILJny Y 'SWIL 10404 SuizÁjesed\n-10443} O1 SUOOue2 314N0AE} 3U1 WO ‘spl10M\nsnonge} ‘suoneo Ásepusfa| “saoiay SNOWE} 2L\nsuooueD pue sw[y 2IU09! JSoWw 2Y} JO SISPEZIeYD\n3u101 p"
+        }
+      ],
+      "o3": [
+        {
+          "doc_id": "DOC-001",
+          "document_type": "Letter / Correspondence",
+          "page": 1,
+          "score": 0.038534,
+          "evidence_text": "<!-- [DocID: DOC-001 | Type: Letter / Correspondence | Page: 1] -->\nVan:\n\ng —.:uungcx\\_‚»\"lcl ugas-\n\n \n\n \n\nVerzonden: maandag 12 november 2018 9:03\n\nAan: \\ P }\n\nCC: i _ e e\nOnderwerp: RE: BWT 35-18-8020 [WIA_39452]\n\nGeachte heer/mevrouwf\n\nVan de heerfT . “3 ontving ik een out of office, verwijzend naar u. Graag wijs ik u op onderstaand\nuitstelverzoek.\n\nTevens zou ik graag de volledige beschrijving"
+        },
+        {
+          "doc_id": "DOC-001",
+          "document_type": "Letter / Correspondence",
+          "page": 2,
+          "score": 0.036975,
+          "evidence_text": "<!-- [DocID: DOC-001 | Type: Letter / Correspondence | Page: 2] -->\nprovided by Wieringa Advocaten or |ts partners shall be limited tothe amount which is paid out under the firm's professional llability Iinsurance Ìn the matter\n\nconcerned. KvK no.:34372239"
+        }
+      ]
+    },
+    "openpss_963387": {
+      "g1": [
+        {
+          "doc_id": "DOC-001",
+          "document_type": "Letter / Correspondence",
+          "page": 1,
+          "score": 0.032787,
+          "evidence_text": "<!-- [DocID: DOC-001 | Type: Letter / Correspondence | Page: 1] -->\nVan:\n\nAan: Wob-coördinatie stadsdeel Noord\n\nOnderwerp: FW: Verslag Schouw Gembo-terrein en reactie op aanvullende vragen\nDatum: vrijdag 5 juni 2020 18:39:08\n\nBijlagen: Verslag veiligheidsschouw Gembo terrein def.pdf\n\nVragen dhr. na veiligheidsschouw Gembo.pdf\n\n \n\nHallo ,\n\nHierbij het verslag van de veiligheidsschouw én de antwoord"
+        },
+        {
+          "doc_id": "DOC-001",
+          "document_type": "Letter / Correspondence",
+          "page": 2,
+          "score": 0.032002,
+          "evidence_text": "<!-- [DocID: DOC-001 | Type: Letter / Correspondence | Page: 2] -->\nVerslag veiligheidsschouw Gembo terrein\nMaandag 28 oktober 2019\n\nAanwezig: bewoners, ondernemers, Heren2, wijkagent, handhaving, gebiedsmakelaar (stadsdeel),\nopenbare orde en veiligheid (stadsdeel).\n\nMet aanwezigen is een rondje over het terrein gelopen en zijn opmerkingen gemaakt over een\naantal locaties. Hieronder een foto versl"
+        }
+      ],
+      "g2": [
+        {
+          "doc_id": "DOC-001",
+          "document_type": "Letter / Correspondence",
+          "page": 2,
+          "score": 0.032787,
+          "evidence_text": "<!-- [DocID: DOC-001 | Type: Letter / Correspondence | Page: 2] -->\nVerslag veiligheidsschouw Gembo terrein\nMaandag 28 oktober 2019\n\nAanwezig: bewoners, ondernemers, Heren2, wijkagent, handhaving, gebiedsmakelaar (stadsdeel),\nopenbare orde en veiligheid (stadsdeel).\n\nMet aanwezigen is een rondje over het terrein gelopen en zijn opmerkingen gemaakt over een\naantal locaties. Hieronder een foto versl"
+        },
+        {
+          "doc_id": "DOC-004",
+          "document_type": "Report",
+          "page": 7,
+          "score": 0.031054,
+          "evidence_text": "<!-- [DocID: DOC-004 | Type: Report | Page: 7] -->\nVerslag veiligheidsschouw Gembo terrein\nMaandag 28 oktober 2019\n\n1\nIk mis het parkeren buiten de vakken op het bedrijventerrein\nHandhaving neemt het parkeren buiten de vakken mee in de surveillances\n\n2\nO.a. op de corridor naast Boogaart.\n\nEr wordt regelmatig door grote boottrailercombinaties geparkeerd en niet bekeurd.\nHandhaving beweer dat er bek"
+        }
+      ],
+      "g3": [
+        {
+          "doc_id": "DOC-004",
+          "document_type": "Report",
+          "page": 7,
+          "score": 0.031778,
+          "evidence_text": "<!-- [DocID: DOC-004 | Type: Report | Page: 7] -->\nVerslag veiligheidsschouw Gembo terrein\nMaandag 28 oktober 2019\n\n1\nIk mis het parkeren buiten de vakken op het bedrijventerrein\nHandhaving neemt het parkeren buiten de vakken mee in de surveillances\n\n2\nO.a. op de corridor naast Boogaart.\n\nEr wordt regelmatig door grote boottrailercombinaties geparkeerd en niet bekeurd.\nHandhaving beweer dat er bek"
+        },
+        {
+          "doc_id": "DOC-004",
+          "document_type": "Report",
+          "page": 7,
+          "score": 0.032258,
+          "evidence_text": "<!-- [DocID: DOC-004 | Type: Report | Page: 7] -->\nDe spiegel lost het probleem deels op, maar de bebording geeft aan dat hier niet geparkeerd mag\nworden (geen vakken).\n\nHandhaving neemt het parkeren buiten de vakken mee in de surveillances\n\n7\nDe bebording voor losloopgebied honden is verwarrend.\n\nBij locatie 7 staat een bord en bij de trailerhelling, maar voor de huizen aangelijnd is niet duideli"
+        }
+      ]
+    }
+  },
+  "notes": "P@k and nDCG@5 are binary page-level on hand-labeled OpenPSS queries. Duplicate page hits count once."
+}

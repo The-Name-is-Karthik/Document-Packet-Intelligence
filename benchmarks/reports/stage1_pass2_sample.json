@@ -1,0 +1,32 @@
+{
+  "backend": "mock JSON (set STAGE1_PASS2=1 for real Qwen)",
+  "n_pass2": 2,
+  "probs": [
+    1.0,
+    0.72,
+    0.5
+  ],
+  "routes": [
+    "forced_root",
+    "borderline",
+    "borderline"
+  ],
+  "n_docs": 2,
+  "documents": [
+    {
+      "doc_id": "DOC-001",
+      "pages": [
+        1,
+        1
+      ]
+    },
+    {
+      "doc_id": "DOC-002",
+      "pages": [
+        2,
+        3
+      ]
+    }
+  ],
+  "note": "Does not retrain OpenPSS. Pass 2 is a yes/no vote on 0.40<P<0.70; no probability blend."
+}

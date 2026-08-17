@@ -1,0 +1,146 @@
+[
+  {
+    "id": "s1",
+    "packet": "synthetic",
+    "query": "INVOICE #8821",
+    "relevant": [{"doc_id": "DOC-001", "page": 1}]
+  },
+  {
+    "id": "s2",
+    "packet": "synthetic",
+    "query": "EUR 1200 VAT 21%",
+    "relevant": [{"doc_id": "DOC-001", "page": 1}]
+  },
+  {
+    "id": "s3",
+    "packet": "synthetic",
+    "query": "Please pay within 14 days",
+    "relevant": [{"page": 1}]
+  },
+  {
+    "id": "s4",
+    "packet": "synthetic",
+    "query": "Toner Paper line items",
+    "relevant": [{"doc_id": "DOC-001", "page": 2}]
+  },
+  {
+    "id": "s5",
+    "packet": "synthetic",
+    "query": "Curriculum Vitae Jane Doe",
+    "relevant": [{"doc_id": "DOC-002", "page": 3}]
+  },
+  {
+    "id": "s6",
+    "packet": "synthetic",
+    "query": "MSc Computer Science work experience",
+    "relevant": [{"page": 3}]
+  },
+  {
+    "id": "s7",
+    "packet": "synthetic",
+    "query": "Geachte heer passport copy",
+    "relevant": [{"doc_id": "DOC-003", "page": 4}]
+  },
+  {
+    "id": "s8",
+    "packet": "synthetic",
+    "query": "Met vriendelijke groet Dear committee",
+    "relevant": [{"page": 4}]
+  },
+  {
+    "id": "o1",
+    "packet": "openpss_902217",
+    "query": "BWT 35-18-8020",
+    "relevant": [{"page": 1}, {"page": 3}, {"page": 4}, {"page": 5}]
+  },
+  {
+    "id": "o2",
+    "packet": "openpss_902217",
+    "query": "WIA_39452",
+    "relevant": [{"page": 1}, {"page": 3}, {"page": 4}]
+  },
+  {
+    "id": "o3",
+    "packet": "openpss_902217",
+    "query": "WIERINGA ADVOCATEN IJdok 17",
+    "relevant": [{"page": 1}]
+  },
+  {
+    "id": "o4",
+    "packet": "openpss_902217",
+    "query": "verlengen tot en met 11 december 2018 zienswijze",
+    "relevant": [{"page": 2}]
+  },
+  {
+    "id": "o5",
+    "packet": "openpss_902217",
+    "query": "Museum of Amsterdam Illusions kenmerk",
+    "relevant": [{"page": 4}, {"page": 5}]
+  },
+  {
+    "id": "o6",
+    "packet": "openpss_902217",
+    "query": "Oudezijds Voorburgwal gemeente Amsterdam",
+    "relevant": [{"page": 5}]
+  },
+  {
+    "id": "o7",
+    "packet": "openpss_902217",
+    "query": "KvK no.: 34372239",
+    "relevant": [{"page": 1}, {"page": 2}]
+  },
+  {
+    "id": "o8",
+    "packet": "openpss_902217",
+    "query": "uitstelverzoek constatering 14 augustus 2018",
+    "relevant": [{"page": 1}]
+  },
+  {
+    "id": "g1",
+    "packet": "openpss_963387",
+    "query": "Wob-coördinatie stadsdeel Noord Verslag Schouw Gembo",
+    "relevant": [{"page": 1}]
+  },
+  {
+    "id": "g2",
+    "packet": "openpss_963387",
+    "query": "Verslag veiligheidsschouw Gembo terrein Maandag 28 oktober 2019",
+    "relevant": [{"page": 2}, {"page": 3}, {"page": 4}]
+  },
+  {
+    "id": "g3",
+    "packet": "openpss_963387",
+    "query": "trailerhelling SPELREGELS niet geparkeerd",
+    "relevant": [{"page": 2}]
+  },
+  {
+    "id": "g4",
+    "packet": "openpss_963387",
+    "query": "speedboten waterpolitie Locatie 2 kinderen zwemmen",
+    "relevant": [{"page": 4}]
+  },
+  {
+    "id": "g5",
+    "packet": "openpss_963387",
+    "query": "Pizza aan het I nachtelijke uren",
+    "relevant": [{"page": 6}]
+  },
+  {
+    "id": "g6",
+    "packet": "openpss_963387",
+    "query": "MORA melding grof vuil prullenbak pizzadozen",
+    "relevant": [{"page": 3}]
+  },
+  {
+    "id": "g7",
+    "packet": "openpss_963387",
+    "query": "verboden aan te meren MORA illegaal bewoonde boot",
+    "relevant": [{"page": 5}]
+  },
+  {
+    "id": "g8",
+    "packet": "openpss_963387",
+    "query": "VERZOEK om cijfers bekeurde parkeer hangjongeren",
+    "relevant": [{"page": 8}]
+  }
+]

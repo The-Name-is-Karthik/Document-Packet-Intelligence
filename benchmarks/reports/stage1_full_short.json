@@ -1,0 +1,184 @@
+{
+  "stage": 1,
+  "subset": "exp_d_full_short_capped_long",
+  "threshold_selected_on": "SHORT train val (last 20% stream ids)",
+  "chosen_threshold": 0.62,
+  "data_source": "nutrientdocs/openpss-mirror",
+  "device": "mps",
+  "train": {
+    "n_pairs": 39192,
+    "encode_s": 490.34,
+    "fit_s": 149.6,
+    "by_regime": {
+      "SHORT": {
+        "n_streams": 164,
+        "n_pages": 36325,
+        "n_pairs": 36161,
+        "encode_s": 433.49,
+        "max_pages": null
+      },
+      "LONG": {
+        "n_streams": 50,
+        "n_pages": 3081,
+        "n_pairs": 3031,
+        "encode_s": 56.85,
+        "max_pages": 80
+      }
+    },
+    "short_val_streams": 40
+  },
+  "val_sweep": [
+    {
+      "boundary_precision": 0.3245,
+      "boundary_recall": 0.6452,
+      "boundary_f1": 0.4318,
+      "page_grouping_accuracy": 0.7722,
+      "page_grouping_ari": 0.0934,
+      "tp": 380,
+      "fp": 791,
+      "fn": 209,
+      "cohen_kappa": 0.3083,
+      "threshold": 0.5,
+      "viterbi_stay": 0.72
+    },
+    {
+      "boundary_precision": 0.346,
+      "boundary_recall": 0.6027,
+      "boundary_f1": 0.4396,
+      "page_grouping_accuracy": 0.7938,
+      "page_grouping_ari": 0.114,
+      "tp": 355,
+      "fp": 671,
+      "fn": 234,
+      "cohen_kappa": 0.3244,
+      "threshold": 0.55,
+      "viterbi_stay": 0.72
+    },
+    {
+      "boundary_precision": 0.3903,
+      "boundary_recall": 0.5195,
+      "boundary_f1": 0.4457,
+      "page_grouping_accuracy": 0.8266,
+      "page_grouping_ari": 0.1746,
+      "tp": 306,
+      "fp": 478,
+      "fn": 283,
+      "cohen_kappa": 0.3454,
+      "threshold": 0.62,
+      "viterbi_stay": 0.72
+    },
+    {
+      "boundary_precision": 0.4458,
+      "boundary_recall": 0.4397,
+      "boundary_f1": 0.4427,
+      "page_grouping_accuracy": 0.8514,
+      "page_grouping_ari": 0.2309,
+      "tp": 259,
+      "fp": 322,
+      "fn": 330,
+      "cohen_kappa": 0.357,
+      "threshold": 0.68,
+      "viterbi_stay": 0.72
+    },
+    {
+      "boundary_precision": 0.4511,
+      "boundary_recall": 0.4075,
+      "boundary_f1": 0.4282,
+      "page_grouping_accuracy": 0.854,
+      "page_grouping_ari": 0.2368,
+      "tp": 240,
+      "fp": 292,
+      "fn": 349,
+      "cohen_kappa": 0.3447,
+      "threshold": 0.74,
+      "viterbi_stay": 0.72
+    },
+    {
+      "boundary_precision": 0.4566,
+      "boundary_recall": 0.4024,
+      "boundary_f1": 0.4278,
+      "page_grouping_accuracy": 0.8555,
+      "page_grouping_ari": 0.2373,
+      "tp": 237,
+      "fp": 282,
+      "fn": 352,
+      "cohen_kappa": 0.3455,
+      "threshold": 0.8,
+      "viterbi_stay": 0.72
+    },
+    {
+      "boundary_precision": 0.4556,
+      "boundary_recall": 0.4007,
+      "boundary_f1": 0.4264,
+      "page_grouping_accuracy": 0.8553,
+      "page_grouping_ari": 0.2373,
+      "tp": 236,
+      "fp": 282,
+      "fn": 353,
+      "cohen_kappa": 0.344,
+      "threshold": 0.85,
+      "viterbi_stay": 0.72
+    }
+  ],
+  "val_best": {
+    "boundary_precision": 0.3903,
+    "boundary_recall": 0.5195,
+    "boundary_f1": 0.4457,
+    "page_grouping_accuracy": 0.8266,
+    "page_grouping_ari": 0.1746,
+    "tp": 306,
+    "fp": 478,
+    "fn": 283,
+    "cohen_kappa": 0.3454,
+    "threshold": 0.62,
+    "viterbi_stay": 0.72
+  },
+  "val_elapsed_s": 228.07,
+  "test_at_val_threshold": {
+    "boundary_precision": 0.379,
+    "boundary_recall": 0.5538,
+    "boundary_f1": 0.45,
+    "page_grouping_accuracy": 0.8343,
+    "page_grouping_ari": 0.3189,
+    "tp": 777,
+    "fp": 1273,
+    "fn": 626,
+    "cohen_kappa": 0.3565,
+    "threshold": 0.62,
+    "viterbi_stay": 0.72
+  },
+  "test_at_0.62": {
+    "boundary_precision": 0.379,
+    "boundary_recall": 0.5538,
+    "boundary_f1": 0.45,
+    "page_grouping_accuracy": 0.8343,
+    "page_grouping_ari": 0.3189,
+    "tp": 777,
+    "fp": 1273,
+    "fn": 626,
+    "cohen_kappa": 0.3565,
+    "threshold": 0.62,
+    "viterbi_stay": 0.72
+  },
+  "boundary_precision": 0.379,
+  "boundary_recall": 0.5538,
+  "boundary_f1": 0.45,
+  "page_grouping_accuracy": 0.8343,
+  "page_grouping_ari": 0.3189,
+  "classification_accuracy": null,
+  "inference_latency_ms_per_pair": 62.43,
+  "memory_rss_mb_peak": 1979.0,
+  "model_size_mb": 3.891,
+  "total_elapsed_s": 1494.59,
+  "counts": {
+    "tp": 777,
+    "fp": 1273,
+    "fn": 626
+  },
+  "eval": {
+    "n_streams": 108,
+    "n_pages": 11462,
+    "elapsed_s": 617.34
+  },
+  "sample_output": "/Users/JohnnyBlaze/Desktop/doc-packet-intelligence/benchmarks/samples/stage1_packet.json"
+}
